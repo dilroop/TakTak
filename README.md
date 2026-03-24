@@ -27,6 +27,9 @@ A tool to automatically crop videos based on audio peaks (e.g., snaps, claps, or
 python taktak.py input.mp4 [options]
 ```
 
+## Example Reel 
+[Snapp ASMR video](https://youtube.com/shorts/Fd-eeWaTFGk?feature=share)
+
 ### Options
 - `input`: Path to the input video file.
 - `-o`, `--output`: Path to the output video file (default: `output.mp4`).
